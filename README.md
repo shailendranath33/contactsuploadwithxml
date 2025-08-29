@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400"></a></p>
 
 <p align="center">
@@ -62,3 +63,22 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+=======
+# contactsuploadwithxml
+Using PHP (laravel), developed a CRUD application for storing contacts.  With the application, a user must be able to bulk import contacts using XML
+please run the below command after downloading the project to a local system. before running the command check the .env file for setting DB connection.
+==> **php artisan migrate** 
+one the above command excutes successfully you will find allthe related tables for running this project.
+after data base tables synced successfully. The next step will be to excute the below command for running the application on the web server
+==>  **php artisan serve**
+once the above command excute successfully you find the below url to run the web application
+127.0.0.1/localhost:8000
+
+in my case I have created a route the final url will be
+https://localhost:8000/contacts
+
+
+
+
+
+>>>>>>> 8d0baa758a90da75c9014dd477e1d3af67bbcb9d
